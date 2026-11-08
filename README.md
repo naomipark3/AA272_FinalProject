@@ -11,6 +11,10 @@ basically just generates the csv file for every trial run of GNSS logger data th
 
 `fetch_cors_data.py` takes a CORS station ID and a date, and downloads that station's daily observation file, the nav file, and the station's NGS reference coordinates into `cors_algorithm_data/`. The reference position is saved as `<site>_ref.json` (ITRF2020 ECEF, in meters) and is the ground truth for checking OLS/WLS results (i.e. making sure the algorithm is producing sensible results before testing the algorithm out on GNSS Logger data).
 
+`ols.py` takes the _table.csv files (a single file or a folder) and solves for the receiver position and clock bias at every epoch with at least 4 satellites, using ordinary least squares. It solves once without corrections, uses that position to compute the atmospheric corrections, drops satellites below the elevation mask (10° by default), and solves again. Results are saved as `<name>_ols.csv` next to the table (one row per epoch: position in ECEF and lat/lon/height, clock bias, satellite count, PDOP, and residual RMS). If a `_ref.json` is in the same folder, it also prints the error against the true position in East/North/Up.
+
+`corrections.py` holds the atmospheric corrections shared by OLS and WLS. Given a table and a receiver position, it adds each satellite's elevation and azimuth, its ionospheric and tropospheric delay, and a corrected range (rho_m) that the solvers use instead of the raw pseudorange.
+
 ## Data organization
 
 Each phone recording gets its own folder in `gnss_logs/`, named after the recording time, and each CORS station-day gets its own folder in `cors_algorithm_data/`. Each folder holds everything needed to process that dataset (observations, nav file, and the adapted table). This hopefully prevents us from mixing up data and trial runs?? 
