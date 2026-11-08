@@ -1,0 +1,11 @@
+{
+  "site": "p222",
+  "frame": "ITRF2020 (ARP)",
+  "epoch": 2026.8474,
+  "ecef_m": [
+    -2689640.675489391,
+    -4290436.955870089,
+    3865051.092734702
+  ],
+  "source": "https://noaa-cors-pds.s3.amazonaws.com/coord/coord_20/p222_20.coord.txt"
+}

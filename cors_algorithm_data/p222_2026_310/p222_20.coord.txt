@@ -1,0 +1,116 @@
+                              ***ITRF2020***
+                COYOTHILLSCN2004 (P222),  CALIFORNIA
+
+ Retrieved from NGS DataBase on 06/09/25 at 13:29:23.
+ _____________________________________________________________________________ 
+|                                                                             |
+|         Antenna Reference Point(ARP): COYOTHILLSCN2004 CORS ARP             |
+|         -------------------------------------------------------             |
+|                             PID = DH9021                                    |
+|                                                                             |
+|                                                                             |
+| ITRF2020 POSITION (EPOCH 2020.0)                                            |
+| Computed in Apr 2025 using data through gpswk 2237.                         |
+|     X =  -2689640.518 m     latitude    =  37 32 21.26653 N                 |
+|     Y =  -4290437.125 m     longitude   = 122 04 59.76571 W                 |
+|     Z =   3865051.027 m     ellipsoid height =   53.512   m                 |
+|                                                                             |
+| ITRF2020 VELOCITY                                                           |
+| Computed in Apr 2025 using data through gpswk 2237.                         |
+|     VX =  -0.0230 m/yr      northward =   0.0129 m/yr                       |
+|     VY =   0.0247 m/yr      eastward  =  -0.0326 m/yr                       |
+|     VZ =   0.0096 m/yr      upward    =  -0.0011 m/yr                       |
+|                                                                             |
+|                                                                             |
+| NAD_83 (2011) POSITION (EPOCH 2010.0)                                       |
+| Transformed from ITRF2020 (epoch 2020.0) position in Apr 2025.              |
+|     X =  -2689639.504 m     latitude    =  37 32 21.24994 N                 |
+|     Y =  -4290438.637 m     longitude   = 122 04 59.69798 W                 |
+|     Z =   3865050.953 m     ellipsoid height =   54.055   m                 |
+|                                                                             |
+| NAD_83 (2011) VELOCITY                                                      |
+| Transformed from ITRF2020 velocity in Apr 2025.                             |
+|     VX =  -0.0068 m/yr      northward =   0.0260 m/yr                       |
+|     VY =   0.0249 m/yr      eastward  =  -0.0190 m/yr                       |
+|     VZ =   0.0193 m/yr      upward    =  -0.0021 m/yr                       |
+|_____________________________________________________________________________|
+|                                                                             |
+| L1 Phase Center of the current GPS antenna: COYOTHILLSCN2004 CORS L1PC      |
+| -------------------------------------------------------------------------   |
+| The Dorne Margolin with chokerings, Model 59 antenna                        |
+| (Antenna Code = TRM59800.80     SCIT) was installed on 16Dec2015.           |
+|        The L2 phase center is 0.031 m above the L1 phase center.            |
+|                             PID = DQ1139                                    |
+|                                                                             |
+|                                                                             |
+| ITRF2020 POSITION (EPOCH 2020.0)                                            |
+| Computed in Apr 2025 using data through gpswk 2237.                         |
+|     X =  -2689640.553 m     latitude    =  37 32 21.26655 N                 |
+|     Y =  -4290437.184 m     longitude   = 122 04 59.76563 W                 |
+|     Z =   3865051.080 m     ellipsoid height =   53.599   m                 |
+|                                                                             |
+| The ITRF2020 VELOCITY of the L1 PC is the same as that for the ARP.         |
+|                                                                             |
+|                                                                             |
+| NAD_83 (2011) POSITION (EPOCH 2010.0)                                       |
+| Transformed from ITRF2020 (epoch 2020.0) position in Apr 2025.              |
+|     X =  -2689639.539 m     latitude    =  37 32 21.24996 N                 |
+|     Y =  -4290438.696 m     longitude   = 122 04 59.69790 W                 |
+|     Z =   3865051.006 m     ellipsoid height =   54.142   m                 |
+|                                                                             |
+| The NAD_83 (2011) VELOCITY of the L1 PC is the same as that for the ARP.    |
+|_____________________________________________________________________________|
+|                                                                             |
+|         Monument: COYOTHILLSCN2004 CORS GRP                                 |
+|         -----------------------------------                                 |
+|                             PID = DH9023                                    |
+|         Inscribed: UNKNOWN                                                  |
+|                                                                             |
+|                                                                             |
+| ITRF2020 POSITION (EPOCH 2020.0)                                            |
+| Computed in Apr 2025 using data through gpswk 2237.                         |
+|     X =  -2689640.515 m     latitude    =  37 32 21.26653 N                 |
+|     Y =  -4290437.119 m     longitude   = 122 04 59.76571 W                 |
+|     Z =   3865051.022 m     ellipsoid height =   53.504   m                 |
+|                                                                             |
+| The ITRF2020 VELOCITY of the monument is the same as that for the ARP.      |
+|                                                                             |
+|                                                                             |
+| NAD_83 (2011) POSITION (EPOCH 2010.0)                                       |
+| Transformed from ITRF2020 (epoch 2020.0) position in Apr 2025.              |
+|     X =  -2689639.500 m     latitude    =  37 32 21.24994 N                 |
+|     Y =  -4290438.631 m     longitude   = 122 04 59.69798 W                 |
+|     Z =   3865050.947 m     ellipsoid height =   54.047   m                 |
+|                                                                             |
+| The NAD_83 (2011) VELOCITY of the monument is the same as that for the ARP. |
+|_____________________________________________________________________________|
+
+
+ * Latitude, longitude and ellipsoid height are computed from their
+   corresponding cartesian coordinates using dimensions for the
+   GRS 80 ellipsoid: semi-major axis = 6,378,137.0 meters
+                          flattening = 1/298.257222101...
+
+
+ * WARNING: Mixing of antenna types can lead to errors of up to 10 cm.
+   in height unless antenna-phase-center variation and antenna-phase-center
+   offset are properly modeled.  See next comment.
+
+ * The coordinates shown on this page were computed using absolute antenna
+   calibrations.  CORS coordinates began using absolute antenna calibrations
+   beginning with IGS08 and NAD 83 (2011, MA11, PA11).  For additional
+   information on the derivation of these positions and velocities and
+   antenna calibrations consult:
+   https://geodesy.noaa.gov/CORS/index.shtml
+   https://geodesy.noaa.gov/ANTCAL/
+
+
+ * For more site specific information on the equipment history and
+   monumentation type consult:
+   https://geodesy.noaa.gov/corsdata/station_log/p222.log.txt
+   https://geodesy.noaa.gov/CORS/ncn_station_pages/index.html?stationID=p222
+
+
+ * The position & velocity were revised in Aug 2011.
+ * The position & velocity were revised in Jun 2019.
+ * The position & velocity were revised in Apr 2025.
