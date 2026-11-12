@@ -73,7 +73,7 @@ def report(name, sol: pd.DataFrame, ref_ecef=None) -> None:
 
 
 #EDIT BASED ON THE SPECIFIC DATA WE'RE WORKING WITH
-TABLE_PATH = "cors_algorithm_data"  # *_table.csv file, or folder searched recursively
+TABLE_PATH = "cors_algorithm_data/p222_2026_310/p2223100_blocked_table.csv"  # *_table.csv file, or folder searched recursively
 CORRECT = True                      # apply iono/tropo corrections and elevation mask
 ELEV_MASK_DEG = 10
 KLOBUCHAR_FALLBACK = "gnss_logs/11_05_22_15_44/gnss_log_2026_11_05_22_15_44.txt"  # used if the folder has no coefficients
